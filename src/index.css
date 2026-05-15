@@ -130,6 +130,10 @@ body {
   gap: 8px;
 }
 
+[data-theme='light'] .btn-primary {
+  color: #ffffff;
+}
+
 .btn-primary:hover {
   background: var(--primary-hover);
   box-shadow: var(--primary-glow);

@@ -19,6 +19,7 @@ function App() {
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
   const [theme, setTheme] = useState('vs-dark');
   const [fontSize, setFontSize] = useState(14);
+  const [keymap, setKeymap] = useState('default');
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const [isDarkMode, setIsDarkMode] = useState(true);
@@ -197,6 +198,8 @@ function App() {
         setTheme={setTheme}
         fontSize={fontSize}
         setFontSize={setFontSize}
+        keymap={keymap}
+        setKeymap={setKeymap}
       />
 
       {toastMessage && (

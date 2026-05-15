@@ -1,4 +1,3 @@
-import React from 'react';
 import { Play, Download, Share2, RefreshCw, Settings, Copy, Sun, Moon, Trash2 } from 'lucide-react';
 import { NovaLogo } from './NovaLogo';
 import { LanguageSelector } from './LanguageSelector';
@@ -71,7 +70,7 @@ export const Header = ({
           title="Run Code (Ctrl + Enter)"
         >
           {isLoading ? (
-            <div className="loading-dot" style={{ background: '#000', animationDirection: 'reverse' }} />
+            <div className="loading-dot" style={{ background: 'currentColor', animationDirection: 'reverse' }} />
           ) : (
             <Play size={16} fill="currentColor" />
           )}

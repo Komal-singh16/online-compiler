@@ -25,7 +25,7 @@ const JUDGE0_LANGUAGE_MAPPING: Record<string, number> = {
 
 export const executeCode = async (
   language: string,
-  version: string,
+  _version: string,
   code: string,
   stdin: string = ''
 ): Promise<ExecuteResult> => {

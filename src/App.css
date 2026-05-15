@@ -157,6 +157,10 @@
   flex-direction: column;
 }
 
+[data-theme='light'] .output-content {
+  background: rgba(0, 0, 0, 0.05);
+}
+
 .stdin-textarea {
   flex: 1;
   width: 100%;

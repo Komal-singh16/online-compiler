@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 export const NovaLogo = ({ size = 32 }: { size?: number }) => {
   return (

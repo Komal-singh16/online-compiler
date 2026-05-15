@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Settings, X } from 'lucide-react';
 
 interface SettingsModalProps {
